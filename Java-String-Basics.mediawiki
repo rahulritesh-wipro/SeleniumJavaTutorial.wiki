@@ -30,7 +30,8 @@ Student s = new Student();
 System.out.println(s);
 System.out.println(s.toString());
 
-=class Student {
+
+class Student {
 String name;
 int rollno;
 Student(String name, int rollno) {
@@ -44,5 +45,5 @@ System.out.println(s1);
 System.out.println(s2);
 System.out.println(s1.toString());
 }
-}=
+}
 
